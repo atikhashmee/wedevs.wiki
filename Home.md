@@ -28,3 +28,8 @@ now go to Project root directory and open the Gitbash or your favourit Command L
 to run the project 
 
 `php -s localhost:8000`
+
+###Serious Note:
+could not work on API documentation on POST. but all APIs are postman tested. 
+but I am listing API here
+
