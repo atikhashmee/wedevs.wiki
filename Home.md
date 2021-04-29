@@ -1,7 +1,7 @@
-Welcome to the wedevs wiki!
+## Gettin started
 
 This project functions to features
-     
+
 *  Token based auth
 *  Category
 *  products
